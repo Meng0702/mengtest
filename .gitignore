@@ -1,0 +1,4 @@
+app-watermark.py
+venv/
+.DS_Store
+.idea/
